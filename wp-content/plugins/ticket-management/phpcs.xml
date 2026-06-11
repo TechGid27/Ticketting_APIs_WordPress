@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<ruleset name="TicketManagement">
+    <description>PHPCS rules for Ticket Management Plugin</description>
+    <rule ref="WordPress"/>
+    <rule ref="WordPress-Extra"/>
+    <rule ref="WordPress-Docs"/>
+    <file>./</file>
+    <exclude-pattern>vendor/</exclude-pattern>
+    <exclude-pattern>node_modules/</exclude-pattern>
+    <exclude-pattern>resources/</exclude-pattern>
+</ruleset>
