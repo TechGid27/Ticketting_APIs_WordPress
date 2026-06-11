@@ -579,6 +579,9 @@
 
 .notice-error {
     border-left-color: var(--tm-danger);
+    position: fixed;
+    bottom: 20px;
+
 }
 
 .notice-info {
@@ -654,31 +657,32 @@
 }
 
 #tm-notices {
-    position: fixed;
-    top: 42px;
-    left: 180px;
+    position: fixed !important;
+    bottom: 20px !important;
+    left: 180px !important;
     z-index: 9999;
     max-width: 400px;
 }
 
 #tm-notices .notice {
-    margin: 0 0 8px 0;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin: 0 0 8px 0 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
 .folded #tm-notices {
-    left: 56px;
+    left: 56px !important;
 }
 
 @media (max-width: 960px) {
     #tm-notices {
-        left: 56px;
+        left: 56px !important;
     }
 }
 
 @media (max-width: 782px) {
     #tm-notices {
-        left: 10px;
-        top: 52px;
+        left: 10px !important;
+        bottom: 10px !important;
+        top: auto !important;
     }
 }

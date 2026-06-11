@@ -1,9 +1,9 @@
+<div id="tm-notices" style="position:fixed!important;bottom:20px!important;left:180px!important;z-index:9999;max-width:400px;">
+    <?php if ($message): ?>
+        <?php echo $message; ?>
+    <?php endif; ?>
+</div>
 <div class="wrap tm-wrap">
-    <div id="tm-notices">
-        <?php if ($message): ?>
-            <?php echo $message; ?>
-        <?php endif; ?>
-    </div>
 
     <div class="tm-page-header">
         <h1>

@@ -1,9 +1,9 @@
+<div id="tm-notices">
+    <?php if ($message): ?>
+        <?php echo $message; ?>
+    <?php endif; ?>
+</div>
 <div class="wrap tm-wrap">
-    <div id="tm-notices">
-        <?php if ($message): ?>
-            <?php echo $message; ?>
-        <?php endif; ?>
-    </div>
 
     <div class="tm-page-header">
         <h1><?php esc_html_e('Review Requests', 'ticket-management'); ?></h1>
